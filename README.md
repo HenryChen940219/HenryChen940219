@@ -1,177 +1,100 @@
 <div align="center">
 
-# 陳紀宇 Chi-Yu, Chen
+# 陳紀宇 ｜ Chi-Yu Chen
 
-**東吳大學 資料科學系 ｜ 行動開發 × 資料科學 × 全端開發**
+**Smart Manufacturing × Industrial AI × Data Science**
+
+東吳大學 資料科學系 ｜ 智慧製造 · 工業人工智慧 · 軟體工程
 
 [![Email](https://img.shields.io/badge/Email-cchen7393%40gmail.com-f97316?style=flat&logo=gmail&logoColor=white)](mailto:cchen7393@gmail.com)
 
 </div>
 
----
+## 關於我 ｜ About Me
 
-## 關於我
+目前就讀東吳大學資料科學系，具備資料分析、機器學習、生成式 AI 與全端系統開發經驗，並於製造業擔任助理應用工程師（實習）。
 
-目前就讀東吳大學資料科學系，涵蓋從行動應用（AR、遊戲開發）、雲端全端開發，到量化金融與自然語言處理的多元實作經驗。熱衷於將生成式 AI、機器學習與雲端技術落地於真實場景，並持續探索 AI 安全的前沿議題。
+希望將資料科學與人工智慧應用於實際製造問題，持續朝工業視覺檢測、製程資訊系統、工業數據分析與智慧製造方向發展。過去也參與教育科技研究、雲端 AI 應用、金融數據分析及 AR 行動開發等跨領域專案。
 
-執行**國科會大專生研究計畫**（NSTC 114-2813-C-031-057-E），研究成果已發表於 **TCSE 2025（台灣軟體工程研討會）**，並獲 AI-MetaACES 2026, APSCE TBICS Festival of Learning 2026 錄取。
+**研究興趣：** 智慧製造、工業 AI、電腦視覺、生成式 AI、製程分析與最佳化。
 
----
+## 企業實習 ｜ Industry Experience
 
-## 專案
+**製造業資訊管理部｜助理應用工程師（實習）**  
+2026.07 – Present
 
-### AI × AR 教育科技
+| 經歷 | 工作方向 |
+| --- | --- |
+| AOI 工業視覺檢測 | 工業影像處理、AI 模型訓練、檢測系統整合與測試 |
+| SFCS 製程資訊系統 | 製程流程分析、企業系統設計、前後端開發與功能驗證 |
 
-#### [ARAssistant — AI 虛擬學習助理與 AR 引導式概念圖學習系統](https://github.com/HenryChen940219/unity-ai-learning-system)
+上述為個人職務經歷摘要，非開源專案。公司原始碼、生產資料、模型權重與內部文件不在此公開。
 
-> 國科會大專生研究計畫 NSTC 114-2813-C-031-057-E ｜ 東吳大學資料科學系
+## 學術研究 ｜ Academic Research
 
-結合**擴增實境（AR）** 與 **Gemini 生成式 AI**，開發應用於物聯網課程的行動學習平台。以運算思維四步驟為核心，透過 3D AI 虛擬助理引導學生完成概念構圖，並以 AR 技術將數位提示疊映於實體學習單，打造虛實整合的沉浸式學習體驗。
+### [ARAssistant — AI 虛擬學習助理與 AR 引導式概念圖學習系統](https://github.com/HenryChen940219/unity-ai-learning-system)
 
-實驗驗證學習動機（p = 0.007）、運算思維傾向（p = 0.022）均顯著提升。
+**國科會大專生研究計畫（NSTC 114-2813-C-031-057-E）**
 
-`Unity` `Vuforia` `Gemini API` `Firebase` `Google Cloud STT/TTS` `C#` `Android`
+整合 Gemini 生成式 AI、Unity 與 AR 技術，開發應用於物聯網程式設計學習的概念構圖引導系統。參與研究設計、系統開發、初步實驗及統計分析，並累積學術論文撰寫與研討會發表經驗。
 
----
+`Unity` `C#` `Gemini API` `Firebase` `AR`
 
-### 金融科技
+## 代表專案 ｜ Selected Projects
 
-#### [因子投資 × 機器學習 — 台灣股市多空組合策略](https://github.com/HenryChen940219/factor-investing-ml-taiwan)
+### 生成式 AI 與系統開發
 
-> 金融科技創新與應用課程期末專案
+| 專案 | 簡介 | 主要技術 |
+| --- | --- | --- |
+| [AI 智慧記帳助理](https://github.com/HenryChen940219/ai-accounting-bot) | 個人開發的 LINE 記帳助理，整合自然語言記帳、收據辨識、語意查詢與消費統計。 | Python、FastAPI、LLM/VLM、RAG、n8n |
+| [Azure 多功能 AI 網頁應用](https://github.com/HenryChen940219/azure-project) | 整合影像辨識、OCR、語音、文字分析及摘要等雲端 AI 功能。 | Flask、Azure、Docker |
+| [RAGPen](https://github.com/HenryChen940219/ragpen) | RAG 系統安全評估與測試專案。 | Python、RAG、AI Security |
 
-以規模、帳面市值比、動能三大量化因子的 IC 時間序列為輸入，訓練 OLS、隨機森林、神經網路（NN1–NN5）、XGBoost、LSTM 等 9 種模型預測下一期 IC，並據此建構多空投資組合，比較各模型在台灣股市（900+ 檔，1999–2025）的選股績效。
+### 機器學習與資料分析
 
-[![Tableau Dashboard](https://img.shields.io/badge/Tableau-互動式儀表板-blue?logo=tableau)](https://public.tableau.com/views/ML_17778235978420/sheet3)
+| 專案 | 簡介 | 主要技術 |
+| --- | --- | --- |
+| [台灣股市多空組合策略](https://github.com/HenryChen940219/factor-investing-ml-taiwan) | 以機器學習預測因子表現，建構並比較多空投資組合。 | Python、XGBoost、LSTM、scikit-learn |
+| [台股高漲幅事件預測](https://github.com/HenryChen940219/tw-stock-prediction-text-mining) | 結合文字探勘、資料重採樣與分類模型進行市場事件預測及回測。 | TF-IDF、CNN、Random Forest、OCSVM |
+| [PTT 文字情緒分析](https://github.com/HenryChen940219/ptt-sentiment-analysis) | 中文文本處理、情緒分析與資料視覺化。 | Python、SnowNLP、OpenCC |
 
-`Python` `scikit-learn` `XGBoost` `TensorFlow/Keras` `LSTM` `Pandas` `Tableau`
+[因子投資互動式 Tableau 儀表板](https://public.tableau.com/views/ML_17778235978420/sheet3)
 
----
+<details>
+<summary>其他全端與 AR 開發作品</summary>
 
-#### [金融科技與智能交易 — 台股高漲幅事件預測](https://github.com/HenryChen940219/tw-stock-prediction-text-mining)
+- [健身工作坊 — 全端健身房網站](https://github.com/HenryChen940219/sqlite-project)
+- [AR Tower Defense — 擴增實境塔防遊戲](https://github.com/HenryChen940219/Unity_SCU_ARFoundation_TD_20250423)
+- [Unity 手機休閒遊戲](https://github.com/HenryChen940219/Unity_SCU_12173212_midterm)
 
-> 金融科技與智能交易課程期末專案
+</details>
 
-利用文字探勘（TF-IDF）與資料重採樣（SMOTETomek）技術，結合 OCSVM、CNN、隨機森林三種模型，預測台灣個股（台積電、緯創、金像電、奇鋐）的高漲幅事件。採 Walk-Forward Validation 回測，以勝率與累積報酬率評估策略績效。
+## 學術成果與榮譽 ｜ Academic Achievements
 
-`Python` `scikit-learn` `TF-IDF` `SMOTETomek` `OCSVM` `CNN` `yfinance` `鉅亨網 API`
+- 國科會大專生研究計畫核定與結案（NSTC 114-2813-C-031-057-E）
+- TCSE 2025 台灣軟體工程研討會研究發表
+- AI-MetaACES 2026 研究成果發表
+- 中央研究院統計科學研究所「資料科學漫步 2025」競賽｜優選
+- 東吳大學學生社會責任實踐專題競賽｜實踐類佳作
+- 教育部數位人文計畫｜優秀青年學者
 
----
+[學術成果與競賽佐證](https://github.com/HenryChen940219/academic-awards) · [技術證照與專業認證](https://github.com/HenryChen940219/certifications)
 
-### 雲端與全端開發
-
-#### [AI 智慧工具平台 — Azure 多功能 AI 網頁應用](https://github.com/HenryChen940219/azure-project)
-
-整合 **6 項 AI 功能**、串接 **9 項 Azure 服務**的多功能網頁應用，功能涵蓋：圖片語音翻譯、文字情緒分析、PDF 摘要、OCR 文字擷取、地址地圖定位、GPT 健康餐點推薦，並以 Docker 容器化部署至 Azure Container Instance。
-
-`Python` `Flask` `Docker` `Azure OpenAI` `Azure Computer Vision` `Azure Speech` `Azure Maps` `Azure Blob Storage`
-
----
-
-#### [健身工作坊 Fitness Workshop — 全端健身房網站](https://github.com/HenryChen940219/sqlite-project)
-
-以 Node.js + SQLite 為後端、Vanilla HTML/CSS/JS 為前端的完整健身房網站。功能包含課程瀏覽、器材購買、購物車（含折扣碼）、會員系統（bcrypt 加密）、VIP 升級機制與問卷回饋系統。
-
-`Node.js` `Express.js` `SQLite` `bcryptjs` `HTML/CSS/JS` `express-session`
-
----
-
-### AR 遊戲開發
-
-#### [AR Tower Defense — 擴增實境塔防遊戲](https://github.com/HenryChen940219/Unity_SCU_ARFoundation_TD_20250423)
-
-基於 **Unity AR Foundation** 的行動裝置 AR 塔防遊戲。玩家透過手機掃描真實平面，將遊戲場景投影至現實世界，操控砲塔抵禦持續湧入的敵人。支援 NavMesh 智慧尋路、血量系統與完整 Game Over 流程。
-
-`Unity 6` `AR Foundation` `ARCore` `NavMesh` `URP` `C#` `Android`
-
----
-
-#### [小宇\_接西瓜 — Unity 手機休閒遊戲](https://github.com/HenryChen940219/Unity_SCU_12173212_midterm)
-
-> 東吳大學 2026 期中作品
-
-以海洋為背景的直式休閒躲避遊戲，共三個關卡（第三關為無盡生存模式）。玩家接住西瓜累積分數，閃避炸彈避免血量歸零。含遊玩紀錄系統、跨關卡血量延續與完整 HUD。
-
-`Unity 6` `URP` `C#` `TextMeshPro` `PlayerPrefs` `Android / iOS`
-
----
-
-## 獎項、研究成果與證照
-
-<table>
-<tr>
-<td width="50%">
-
-### 研究成果 &nbsp;[![repo](https://img.shields.io/badge/repo-academic--awards-6366f1?style=flat)](https://github.com/HenryChen940219/academic-awards)
-
-**[TCSE 2025 發表證明](https://github.com/HenryChen940219/academic-awards/blob/main/TCSE台灣軟體工程研討會_發表證明.png)**
-第二十一屆台灣軟體工程研討會，發表 AR × AI 學習系統研究，高雄，台灣。
-
-**[國科會大專生研究計畫結案證明](https://github.com/HenryChen940219/academic-awards/blob/main/國科會大專生研究計畫英文結案證明.png)**
-NSTC 114-2813-C-031-057-E，結案報告通過審查。
-
-**[AI-MetaACES 2026 接收函](https://github.com/HenryChen940219/academic-awards/blob/main/熊本研討會接收函.png)**
-論文獲 AI-MetaACES 2026, APSCE TBICS Festival of Learning 2026 國際研討會接收。
-
-</td>
-<td width="50%">
-
-### 競賽獎項 &nbsp;[![repo](https://img.shields.io/badge/repo-academic--awards-6366f1?style=flat)](https://github.com/HenryChen940219/academic-awards)
-
-**[中研院統計所資科漫步競賽 — 優選](https://github.com/HenryChen940219/academic-awards/blob/main/中研院統計科學研究所資科漫步競賽_優選.png)**
-中央研究院統計科學研究所主辦，資料科學實作競賽優選。
-
-**[學生社會責任專題競賽](https://github.com/HenryChen940219/academic-awards/blob/main/學生社會責任專題競賽.png)**
-大學社會責任（USR）專題競賽入選成果。
-
-**[數位人文優秀青年學者](https://github.com/HenryChen940219/academic-awards/blob/main/數位人文優秀青年學者.png)**
-獲選數位人文領域優秀青年學者表揚。
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 技術證照 &nbsp;[![repo](https://img.shields.io/badge/repo-certifications-6366f1?style=flat)](https://github.com/HenryChen940219/certifications)
-
-**[NVIDIA 深度學習證書](https://github.com/HenryChen940219/certifications/blob/main/深度學習%20_%20NVIDIA證書.png)**
-NVIDIA Deep Learning Institute（DLI）深度學習課程結業證書。
-
-**[NVIDIA Jetson Nano 證書](https://github.com/HenryChen940219/certifications/blob/main/jetson%20nano%20_%20NVIDIA證書.png)**
-NVIDIA DLI Jetson Nano 邊緣 AI 課程結業證書。
-
-</td>
-<td width="50%">
-
-### 專業認證 &nbsp;[![repo](https://img.shields.io/badge/repo-certifications-6366f1?style=flat)](https://github.com/HenryChen940219/certifications)
-
-**[Google Gemini Certified Educator](https://github.com/HenryChen940219/certifications/blob/main/Gemini%20Certified%20Eduacator.png)**
-通過 Google Gemini 認證教育工作者測驗。
-
-**[Google Analytics 認證](https://github.com/HenryChen940219/certifications/blob/main/Google%20Analytics%20(%E5%88%86%E6%9E%90)%20%E8%AA%8D%E8%AD%89%E8%AD%89%E6%9B%B8.png)**
-通過 Google Analytics（GA4）官方認證考試。
-
-</td>
-</tr>
-</table>
-
----
-
-## 技術棧
+## 技術棧 ｜ Technical Skills
 
 | 領域 | 技術 |
-|------|------|
-| **語言** | Python · C# · JavaScript · SQL |
-| **AI / ML** | Gemini API · Azure OpenAI · scikit-learn · TensorFlow · XGBoost · LSTM · SnowNLP |
-| **AR / 遊戲** | Unity · Vuforia · AR Foundation · ARCore · NavMesh |
-| **後端 / 雲端** | Flask · Node.js · Express · Docker · Azure · Firebase · Google Cloud |
-| **資料庫** | SQLite · Firebase Realtime DB · Azure Blob Storage |
-| **工具** | Git · Jupyter · Tableau · ReportLab |
+| --- | --- |
+| 程式語言 | Python、C#、SQL、JavaScript |
+| AI 與機器學習 | YOLOv8、TensorFlow/Keras、scikit-learn、XGBoost、LLM/VLM、RAG |
+| 全端與企業系統 | ASP.NET Core、WinForms、Vue 3、FastAPI、Flask、REST API、Node.js |
+| 資料庫與雲端 | SQL Server、SQLite、Firebase、Azure、Docker |
+| AR 與行動應用 | Unity、Vuforia、AR Foundation |
+| 開發與分析工具 | Git、Jupyter、Pandas、Tableau、n8n、自動化測試 |
 
 ---
 
 <div align="center">
 
-*東吳大學 資料科學系 ｜ HenryChen940219*
+*Exploring industrial AI and smart manufacturing through data science, research, and engineering.*
 
 </div>
